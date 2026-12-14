@@ -1,5 +1,5 @@
 import './style.css';
-import { PrestamoController } from './Controllers/PrestamoController.js';
+import { PrestamoController } from './controllers/PrestamoController.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const appContainer = document.getElementById('app');
